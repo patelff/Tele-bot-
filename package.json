@@ -1,0 +1,9 @@
+{
+  "name": "earninstafollowers_bot",
+  "version": "7.2.0",
+  "description": "Telegram bot for Instagram followers",
+  "main": "patel.py",
+  "scripts": {
+    "start": "python patel.py"
+  }
+}
